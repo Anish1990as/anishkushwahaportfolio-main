@@ -1,0 +1,119 @@
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 24px;
+}
+
+.skill-card {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  height: 100%;
+  cursor: pointer;
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+  gap: 16px;
+}
+
+.skill-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: rgba(30, 34, 51, 0.8);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.skill-icon {
+  color: var(--accent-blue);
+  transition: all 0.3s ease;
+}
+
+.skill-category {
+  font-size: 0.75rem;
+  font-family: var(--font-headings);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.skill-name {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.skill-desc {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* Card Hover and Metallic Shine Effects */
+.skill-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--accent-blue);
+  box-shadow: var(--glow-shadow);
+}
+
+.skill-card:hover .skill-icon-wrapper {
+  background: var(--accent-gradient);
+  border-color: transparent;
+  box-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
+}
+
+.skill-card:hover .skill-icon {
+  color: var(--primary-bg);
+  transform: scale(1.1);
+}
+
+.skill-card:hover .skill-name {
+  color: var(--accent-blue);
+}
+
+/* Subtly animated gradient shimmer on hover */
+.card-shine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(0, 240, 255, 0.03) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.6s ease-in-out;
+  pointer-events: none;
+}
+
+.skill-card:hover .card-shine {
+  transform: translateX(100%);
+}
+
+@media (max-width: 576px) {
+  .skill-card {
+    padding: 24px;
+  }
+}
