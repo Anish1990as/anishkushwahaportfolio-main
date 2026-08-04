@@ -54,13 +54,13 @@ export default function Footer() {
             <span>Anish Kushwaha</span>
           </div>
           <div className="footer-socials">
-            <a href="https://github.com/Akhil11222" target="_blank" rel="noopener noreferrer" className="footer-social-link" aria-label="GitHub">
+            <a href="https://github.com/Anish1990as" target="_blank" rel="noopener noreferrer" className="footer-social-link" aria-label="GitHub">
               <Github size={18} />
             </a>
-            <a href="https://www.linkedin.com/in/akhil-tiwari-889958326/" target="_blank" rel="noopener noreferrer" className="footer-social-link" aria-label="LinkedIn">
+            <a href="https://in.linkedin.com/in/anish-kushawaha" target="_blank" rel="noopener noreferrer" className="footer-social-link" aria-label="LinkedIn">
               <Linkedin size={18} />
             </a>
-            <a href="mailto:akhiltiwari575@gmail.com" className="footer-social-link" aria-label="Email">
+            <a href="mailto:anishkushwaha890@gmail.com" className="footer-social-link" aria-label="Email">
               <Mail size={18} />
             </a>
           </div>
@@ -69,7 +69,7 @@ export default function Footer() {
         <div className="footer-bottom">
           <p className="copyright-text">
             &copy; {currentYear} Anish Kushwaha. All rights reserved. 
-            <span className="footer-credit"> Designed & Engineered with React & CSS.</span>
+            <span className="footer-credit"> Designed by <a href="https://devzuno.com" target="_blank" rel="noopener noreferrer">Devzuno Technologies Pvt. Ltd.</a></span>
           </p>
           <a href="#home" onClick={scrollToTop} className="back-to-top-btn" aria-label="Scroll back to top">
             <span className="btn-text">Back to top</span>

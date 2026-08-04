@@ -16,13 +16,13 @@ export default function About() {
           <div className="about-summary-box metallic-card">
             <h3 className="about-heading">Professional Summary</h3>
             <p className="about-text">
-              WordPress Developer focused on building responsive, high-performance websites using Elementor and custom CSS. 
-              Proven ability to troubleshoot UI/UX issues, optimize site speed, and integrate dynamic features to deliver seamless user experiences.
+              Founder & CEO at Devzuno Technologies and Full Stack Developer focused on building scalable web applications using Python, Django, React, and Node.js. 
+              Experienced in designing AI-powered School ERP systems, restaurant booking platforms, and custom software architectures. Dedicated to clean coding practices, team leadership, and delivering reliable tech solutions.
             </p>
             <div className="about-meta-grid">
               <div className="meta-item">
                 <MapPin className="meta-icon" size={18} />
-                <span>Pratapgarh, Uttar Pradesh, India</span>
+                <span>Robertsganj, Sonbhadra, Uttar Pradesh, India</span>
               </div>
               <div className="meta-item">
                 <Globe className="meta-icon" size={18} />
@@ -58,10 +58,10 @@ export default function About() {
               </div>
               <h3>Core Focus</h3>
               <ul className="details-list">
-                <li>Clean, Structured Code</li>
-                <li>Speed & SEO Optimization</li>
-                <li>Figma/PSD-to-WordPress</li>
-                <li>Cross-Browser Compatibility</li>
+                <li>Full-Stack Architecture</li>
+                <li>Python, Django & React SPAs</li>
+                <li>School ERP & SaaS Development</li>
+                <li>REST API & Database Design</li>
               </ul>
             </div>
           </div>

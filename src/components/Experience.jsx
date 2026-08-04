@@ -8,30 +8,30 @@ export default function Experience() {
   const experienceData = [
     {
       id: 1,
-      role: 'WordPress Developer',
-      company: 'Webvoom Pvt. Ltd.',
-      location: 'Lucknow',
-      period: 'April 2026 - PRESENT',
+      role: 'Founder & CEO',
+      company: 'Devzuno Technologies Pvt. Ltd.',
+      location: 'India (On-site)',
+      period: 'Jan 2026 - PRESENT',
       type: 'Full-time',
-      details: 'Converted Figma/PSD designs into fully responsive WordPress sites and integrated third-party APIs and payment gateways. Optimized site speed, security, and SEO performance while resolving critical bugs and handling live client updates.'
+      details: 'Building School Thinker, an AI-powered School ERP platform to automate admissions, attendance, fees, examinations, transport, and hostel operations. Led product development, technical architecture, and cloud deployment using Python, Django, React, React Native, Node.js, and Docker.'
     },
     {
       id: 2,
-      role: 'Jr. Developer',
-      company: 'Vollywide Media',
-      location: 'Hyderabad (Remote)',
-      period: 'December 2025 - March 2026',
-      type: 'Remote',
-      details: 'Built and maintained responsive WordPress sites using Elementor and custom CSS, while optimizing performance and resolving critical UI/UX issues.'
+      role: 'Python Developer',
+      company: '',
+      location: 'Kerala, India (Remote)',
+      period: 'August 2025 - November 2025',
+      type: 'Internship',
+      details: 'Developed scalable web applications using Python and React. Designed and implemented a comprehensive Restaurant Booking System with secure payment gateway integration, user registration, and an admin dashboard. Built RESTful APIs using Django.'
     },
     {
       id: 3,
-      role: 'Software Developer Trainee',
-      company: 'White Soft Info',
-      location: 'Lucknow (Remote)',
-      period: 'June 2025 - November 2025',
-      type: 'Trainee / Remote',
-      details: 'Developed and updated fully responsive WordPress sites using Elementor, HTML, CSS, and basic PHP.'
+      role: 'Summer Trainee',
+      company: 'Techpile Technology Pvt. Ltd.',
+      location: 'Lucknow, Uttar Pradesh, India',
+      period: 'July 2024 - August 2025',
+      type: 'Apprenticeship / On-site',
+      details: 'Gained hands-on experience in web development using HTML, CSS, and Django. Collaborated with team members to design and build a Learning Management System (LMS) project.'
     }
   ];
 
@@ -72,7 +72,7 @@ export default function Experience() {
                   </div>
 
                   <h3 className="job-title">{exp.role}</h3>
-                  <h4 className="job-company">{exp.company}</h4>
+                  {exp.company && <h4 className="job-company">{exp.company}</h4>}
 
                   <div className="job-location">
                     <MapPin size={14} />

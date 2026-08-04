@@ -22,33 +22,33 @@ export default function Projects() {
   const projectsData = [
     {
       id: 1,
-      title: 'Webvoom Enterprise Builds',
-      description: 'Converted complex Figma designs into responsive, high-performance WordPress sites with integrated payment gateways and third-party APIs.',
-      tech: ['WordPress', 'PHP', 'Figma', 'API Integration', 'WooCommerce'],
+      title: 'School Thinker (AI School ERP)',
+      description: 'Designed and built an AI-powered School ERP platform to automate admissions, attendance, fees, exams, and transportation. Managed technical architecture, database design, and cloud deployments.',
+      tech: ['Python', 'Django', 'React.js', 'React Native', 'PostgreSQL', 'Docker', 'AWS'],
       iconType: 'globe',
       accentClass: 'accent-blue',
-      liveLink: 'https://github.com/Akhil11222',
-      gitLink: 'https://github.com/Akhil11222'
+      liveLink: 'https://github.com/Anish1990as',
+      gitLink: 'https://github.com/Anish1990as'
     },
     {
       id: 2,
-      title: 'Vollywide Media Solutions',
-      description: 'Engineered scalable frontend solutions and resolved critical UI/UX bottlenecks to optimize web performance and user retention.',
-      tech: ['WordPress', 'Elementor Pro', 'Custom CSS', 'UI/UX', 'Performance Optimization'],
+      title: 'Restaurant Booking System',
+      description: 'Engineered a full-featured booking platform with user registration, secure table reservations, active payment gateway integration, and a comprehensive admin management panel.',
+      tech: ['Python', 'React.js', 'Django/Flask', 'REST APIs', 'SQL', 'Unit Testing'],
       iconType: 'monitor',
       accentClass: 'accent-silver',
-      liveLink: 'https://github.com/Akhil11222',
-      gitLink: 'https://github.com/Akhil11222'
+      liveLink: 'https://github.com/Anish1990as',
+      gitLink: 'https://github.com/Anish1990as'
     },
     {
       id: 3,
-      title: 'White Soft Frontend Architectures',
-      description: 'Developed responsive web architectures combining HTML, CSS, and dynamic CMS elements for seamless cross-device functionality.',
-      tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'CMS'],
+      title: 'Learning Management System (LMS)',
+      description: 'Collaborated on developing a robust Learning Management System for student course management, featuring custom quizzes, video lectures, and student progress tracking.',
+      tech: ['Django', 'HTML5', 'CSS3', 'JavaScript', 'Bootstrap', 'Git'],
       iconType: 'code',
       accentClass: 'accent-blue',
-      liveLink: 'https://github.com/Akhil11222',
-      gitLink: 'https://github.com/Akhil11222'
+      liveLink: 'https://github.com/Anish1990as',
+      gitLink: 'https://github.com/Anish1990as'
     }
   ];
 

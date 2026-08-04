@@ -69,6 +69,18 @@
   text-align: left;
 }
 
+.copyright-text a {
+  color: var(--accent-blue);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.copyright-text a:hover {
+  color: var(--text-white);
+  text-shadow: 0 0 8px rgba(0, 240, 255, 0.4);
+}
+
 .footer-credit {
   display: inline;
 }

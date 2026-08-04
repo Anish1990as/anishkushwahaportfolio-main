@@ -2,10 +2,10 @@ import React, { useState } from 'react';
 import { Mail, Phone, MapPin, Send, CheckCircle } from 'lucide-react';
 import './Contact.css';
 
-const WEB3FORMS_ACCESS_KEY = "2b56d4bd-9623-494e-bb90-b8373a3ac03d";
+const WEB3FORMS_ACCESS_KEY = "aff7e240-0bac-4237-8634-f1209c8e3434";
 
 export default function Contact() {
-  const [formData, setFormData] = useState({ name: '', email: '', message: '' });
+  const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState(null);
@@ -21,6 +21,7 @@ export default function Contact() {
       access_key: WEB3FORMS_ACCESS_KEY,
       name: formData.name,
       email: formData.email,
+      phone: formData.phone,
       message: formData.message,
       subject: "New Portfolio Message from " + formData.name
     };
@@ -39,7 +40,7 @@ export default function Contact() {
 
       if (response.status === 200 && result.success) {
         setSubmitted(true);
-        setFormData({ name: '', email: '', message: '' });
+        setFormData({ name: '', email: '', phone: '', message: '' });
         setTimeout(() => setSubmitted(false), 6000);
       } else {
         setSubmitError(result.message || "Something went wrong. Please try again.");
@@ -78,7 +79,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4>Email</h4>
-                  <a href="mailto:akhiltiwari575@gmail.com" className="detail-link">akhiltiwari575@gmail.com</a>
+                  <a href="mailto:anishkushwaha890@gmail.com" className="detail-link">anishkushwaha890@gmail.com</a>
                 </div>
               </div>
 
@@ -88,7 +89,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4>Phone</h4>
-                  <a href="tel:+919532924543" className="detail-link">+91 9532924543</a>
+                  <a href="tel:+919653045949" className="detail-link">+91 9653045949</a>
                 </div>
               </div>
 
@@ -98,7 +99,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4>Location</h4>
-                  <p className="detail-text">Pratapgarh, Uttar Pradesh, India</p>
+                  <p className="detail-text">Robertsganj, Sonbhadra, Uttar Pradesh, India</p>
                 </div>
               </div>
             </div>
@@ -128,7 +129,7 @@ export default function Contact() {
                       name="name" 
                       value={formData.name}
                       onChange={handleChange}
-                      placeholder="John Doe" 
+                      placeholder="Your Name" 
                       className="form-input" 
                       required
                     />
@@ -142,9 +143,22 @@ export default function Contact() {
                       name="email" 
                       value={formData.email}
                       onChange={handleChange}
-                      placeholder="john@example.com" 
+                      placeholder="Your Email Address" 
                       className="form-input" 
                       required
+                    />
+                  </div>
+
+                  <div className="form-group">
+                    <label htmlFor="phone" className="form-label">Phone Number</label>
+                    <input 
+                      type="tel" 
+                      id="phone" 
+                      name="phone" 
+                      value={formData.phone}
+                      onChange={handleChange}
+                      placeholder="Your Phone Number (Optional)" 
+                      className="form-input" 
                     />
                   </div>
 
@@ -156,7 +170,7 @@ export default function Contact() {
                       rows="5" 
                       value={formData.message}
                       onChange={handleChange}
-                      placeholder="Write your message details here..." 
+                      placeholder="Write your message here..." 
                       className="form-textarea" 
                       required
                     ></textarea>

@@ -56,17 +56,17 @@ export default function Hero() {
           </h1>
           
           <h2 className="hero-subtitle">
-            Web Development <span className="subtitle-divider">|</span> WordPress Developer
+            Founder @ Devzuno Technologies <span className="subtitle-divider">|</span> Full Stack Developer
           </h2>
 
           <div className="hero-location">
             <MapPin size={16} />
-            <span>Pratapgarh, Uttar Pradesh, India</span>
+            <span>Robertsganj, Sonbhadra, Uttar Pradesh, India</span>
           </div>
           
           <p className="hero-description">
-            I craft high-performance, responsive websites with polished UI/UX experiences. 
-            Specializing in custom WordPress solutions, Elementor wizardry, and modern frontend technologies.
+            I build scalable full-stack web applications and AI-powered School ERP solutions. 
+            Specializing in Python, Django, React, React Native, and modern cloud deployment architectures.
           </p>
 
           <div className="hero-ctas">
@@ -79,13 +79,13 @@ export default function Hero() {
           </div>
 
           <div className="hero-socials">
-            <a href="https://github.com/Akhil11222" target="_blank" rel="noopener noreferrer" className="social-icon-btn" aria-label="GitHub">
+            <a href="https://github.com/Anish1990as" target="_blank" rel="noopener noreferrer" className="social-icon-btn" aria-label="GitHub">
               <Github size={20} />
             </a>
-            <a href="https://www.linkedin.com/in/akhil-tiwari-889958326/" target="_blank" rel="noopener noreferrer" className="social-icon-btn" aria-label="LinkedIn">
+            <a href="https://in.linkedin.com/in/anish-kushawaha" target="_blank" rel="noopener noreferrer" className="social-icon-btn" aria-label="LinkedIn">
               <Linkedin size={20} />
             </a>
-            <a href="mailto:akhiltiwari575@gmail.com" className="social-icon-btn" aria-label="Email">
+            <a href="mailto:anishkushwaha890@gmail.com" className="social-icon-btn" aria-label="Email">
               <Mail size={20} />
             </a>
           </div>
