@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import './Navbar.css';
-import avatarImg from '../assets/avatar.jpg';
+import avatarImg from '../assets/Avatar.png';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);

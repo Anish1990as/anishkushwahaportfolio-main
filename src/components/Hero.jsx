@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowDown, Mail, MapPin } from 'lucide-react';
 import './Hero.css';
-import avatarImg from '../assets/avatar.jpg';
+import avatarImg from '../assets/Avatar.png';
 
 const Github = (props) => (
   <svg
