@@ -179,4 +179,42 @@
   .timeline-card-wrapper {
     max-width: 100%;
   }
+
+  .timeline-card-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 576px) {
+  .timeline-card {
+    padding: 20px;
+  }
+
+  .timeline-dot {
+    width: 32px;
+    height: 32px;
+  }
+
+  .job-title {
+    font-size: 1.2rem;
+  }
+
+  .job-details {
+    font-size: 0.9rem;
+  }
+
+  .timeline-item.left,
+  .timeline-item.right {
+    padding-left: 48px;
+  }
+
+  .timeline-item.left .timeline-dot-wrapper,
+  .timeline-item.right .timeline-dot-wrapper {
+    left: 16px;
+  }
+
+  .timeline-line {
+    left: 16px;
+  }
 }

@@ -320,15 +320,37 @@
     width: 260px;
     height: 260px;
   }
+
+  .hero-location {
+    justify-content: center;
+  }
+
+  .hero-socials {
+    justify-content: center;
+  }
+
+  .hero-ctas {
+    justify-content: center;
+  }
 }
 
 @media (max-width: 576px) {
+  .hero-section {
+    padding-top: 80px;
+    min-height: auto;
+    padding-bottom: 60px;
+  }
+
   .hero-title {
-    font-size: 2.3rem;
+    font-size: 2rem;
   }
   
   .hero-subtitle {
-    font-size: 1.25rem;
+    font-size: 1.1rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
   }
 
   .hero-ctas {
@@ -342,7 +364,39 @@
   }
 
   .avatar-wrapper {
+    width: 200px;
+    height: 200px;
+  }
+
+  /* Reduce glow sizes to prevent horizontal overflow */
+  .bg-glow-blue {
+    width: 200px;
+    height: 200px;
+  }
+
+  .bg-glow-teal {
     width: 220px;
     height: 220px;
+  }
+
+  .hero-location {
+    font-size: 0.9rem;
+  }
+
+  .hero-badge {
+    margin-bottom: 16px;
+  }
+
+  .badge-text {
+    font-size: 0.75rem;
+  }
+
+  /* Hide geometric shapes on mobile to reduce visual clutter */
+  .geom-shape {
+    display: none;
+  }
+
+  .scroll-indicator {
+    display: none;
   }
 }

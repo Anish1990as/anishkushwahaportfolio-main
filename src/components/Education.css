@@ -138,4 +138,23 @@
   .edu-card {
     padding: 24px;
   }
+
+  .edu-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .edu-degree {
+    font-size: 1.25rem;
+  }
+
+  .edu-subject {
+    font-size: 1rem;
+  }
+
+  .edu-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 16px;
+  }
 }

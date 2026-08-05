@@ -108,6 +108,10 @@
 }
 
 @media (max-width: 576px) {
+  .footer-section {
+    padding: 32px 0;
+  }
+
   .footer-top {
     flex-direction: column;
     gap: 20px;
@@ -122,10 +126,20 @@
 
   .copyright-text {
     text-align: center;
+    font-size: 0.8rem;
   }
 
   .footer-credit {
     display: block;
     margin-top: 4px;
+  }
+
+  .back-to-top-btn {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+
+  .footer-logo {
+    font-size: 1.1rem;
   }
 }

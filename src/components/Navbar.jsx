@@ -8,6 +8,16 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
 
+  // Lock body scroll when mobile sidebar is open
+  useEffect(() => {
+    if (isOpen) {
+      document.body.classList.add('body-no-scroll');
+    } else {
+      document.body.classList.remove('body-no-scroll');
+    }
+    return () => document.body.classList.remove('body-no-scroll');
+  }, [isOpen]);
+
   useEffect(() => {
     const handleScroll = () => {
       // Background scroll check
@@ -81,7 +91,13 @@ export default function Navbar() {
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
 
-        {/* Mobile Sidebar Overlay */}
+        {/* Mobile Overlay Backdrop */}
+        <div 
+          className={`mobile-overlay ${isOpen ? 'active' : ''}`} 
+          onClick={() => setIsOpen(false)}
+        />
+
+        {/* Mobile Sidebar */}
         <div className={`mobile-sidebar ${isOpen ? 'active' : ''}`}>
           <ul className="mobile-nav-menu">
             {navLinks.map((link) => (
