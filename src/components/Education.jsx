@@ -1,72 +1,79 @@
-import React from 'react';
-import { GraduationCap, Shield, Calendar, Award, School } from 'lucide-react';
+import { GraduationCap, Shield, Award, Building2 } from 'lucide-react';
 import './Education.css';
 
 export default function Education() {
   return (
-    <section id="education" className="education-section section-padding reveal">
+    <section
+      id="education"
+      className="education-section section-padding section-divider reveal"
+      aria-labelledby="education-heading"
+    >
       <div className="container">
         <div className="section-header">
-          <h2>Education & Credentials</h2>
-          <p>My academic foundation and specialized training programs</p>
+          <span className="section-eyebrow">06 / Education</span>
+          <h2 id="education-heading">Academic foundation &amp; security training.</h2>
+          <p>Formal computer engineering coursework complemented by practical cybersecurity training.</p>
         </div>
 
-        <div className="education-grid">
-          {/* Degree Card */}
-          <div className="edu-card metallic-card">
-            <div className="edu-icon-wrapper">
-              <GraduationCap className="edu-icon" size={28} />
-            </div>
-            
-            <div className="edu-header">
-              <span className="edu-year">
-                <Calendar size={14} />
-                2021 - 2025
-              </span>
-              <span className="edu-tag">B.Tech</span>
+        <div className="edu-grid">
+          <article className="edu-card studio-card spotlight-card">
+            <div className="edu-top">
+              <div className="edu-icon-box" aria-hidden="true">
+                <GraduationCap size={22} strokeWidth={1.75} />
+              </div>
+              <div className="edu-badges">
+                <span className="edu-year">2021 — 2025</span>
+                <span className="chip chip-accent">B.Tech</span>
+              </div>
             </div>
 
             <h3 className="edu-degree">Bachelor of Technology (B.Tech)</h3>
-            <h4 className="edu-subject">Information Technology</h4>
-            
+            <p className="edu-subject">Information Technology</p>
+
             <div className="edu-institute">
-              <School size={16} />
-              <span>Institute of Engineering & Technology, Dr. R. M. L. Avadh University, Ayodhya</span>
+              <Building2 size={15} aria-hidden="true" />
+              <span>Institute of Engineering &amp; Technology, Dr. R. M. L. Avadh University, Ayodhya</span>
             </div>
 
-            <div className="edu-performance">
-              <Award className="score-icon" size={16} />
-              <span>Percentage: <strong>66.67%</strong></span>
+            <div className="edu-bottom">
+              <div className="edu-score">
+                <Award size={15} aria-hidden="true" />
+                <span>Aggregate Percentage</span>
+                <strong>66.67%</strong>
+              </div>
             </div>
-          </div>
+          </article>
 
-          {/* Internship Card */}
-          <div className="edu-card metallic-card">
-            <div className="edu-icon-wrapper">
-              <Shield className="edu-icon" size={28} />
+          <article className="edu-card studio-card spotlight-card">
+            <div className="edu-top">
+              <div className="edu-icon-box" aria-hidden="true">
+                <Shield size={22} strokeWidth={1.75} />
+              </div>
+              <div className="edu-badges">
+                <span className="edu-year">May — Jun 2024</span>
+                <span className="chip">Virtual Internship</span>
+              </div>
             </div>
 
-            <div className="edu-header">
-              <span className="edu-year">
-                <Calendar size={14} />
-                May 2024 - June 2024
-              </span>
-              <span className="edu-tag">Internship</span>
-            </div>
+            <h3 className="edu-degree">Ethical Hacking &amp; Penetration Testing</h3>
+            <p className="edu-subject">Cybersecurity Training Program</p>
 
-            <h3 className="edu-degree">Ethical Hacking & Penetration Testing</h3>
-            <h4 className="edu-subject">Virtual Internship</h4>
-            
             <div className="edu-institute">
-              <School size={16} />
+              <Building2 size={15} aria-hidden="true" />
               <span>C-DAC Noida (Centre for Development of Advanced Computing)</span>
             </div>
 
             <p className="edu-details">
-              Gained practical insights into cyber security standards, vulnerability assessments, network scanning, 
-              penetration testing methodologies, and defensive security measures.
+              Practical insights into cybersecurity standards, vulnerability assessments, network
+              scanning, penetration testing methodologies, and defensive security measures.
             </p>
-          </div>
+
+            <div className="edu-tags">
+              <span className="chip">Vulnerability Assessment</span>
+              <span className="chip">Network Scanning</span>
+              <span className="chip">Defensive Security</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>

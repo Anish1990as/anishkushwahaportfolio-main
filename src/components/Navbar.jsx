@@ -1,14 +1,21 @@
-import React, { useState, useEffect } from 'react';
-import { Menu, X } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Menu, X, ArrowUpRight, Mail } from 'lucide-react';
+import { GithubIcon, LinkedinIcon } from './SocialIcons';
 import './Navbar.css';
-import avatarImg from '../assets/Avatar.webp';
+
+const NAV_LINKS = [
+  { name: 'About', href: '#about', index: '01' },
+  { name: 'Services', href: '#services', index: '02' },
+  { name: 'Projects', href: '#projects', index: '03' },
+  { name: 'Experience', href: '#experience', index: '04' },
+  { name: 'FAQ', href: '#faq', index: '05' },
+];
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
 
-  // Lock body scroll when mobile sidebar is open
   useEffect(() => {
     if (isOpen) {
       document.body.classList.add('body-no-scroll');
@@ -19,101 +26,152 @@ export default function Navbar() {
   }, [isOpen]);
 
   useEffect(() => {
-    const handleScroll = () => {
-      // Background scroll check
-      if (window.scrollY > 20) {
-        setScrolled(true);
-      } else {
-        setScrolled(false);
-      }
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') setIsOpen(false);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
 
-      // Active section check
-      const sections = ['home', 'about', 'skills', 'experience', 'projects', 'education', 'contact'];
-      const scrollPosition = window.scrollY + 120; // Offset for sticky navbar
+  useEffect(() => {
+    const sections = ['home', 'about', 'services', 'skills', 'projects', 'experience', 'education', 'faq', 'contact'];
+
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 24);
+      const scrollPosition = window.scrollY + 180;
+      let current = 'home';
 
       for (const section of sections) {
         const el = document.getElementById(section);
-        if (el) {
-          const top = el.offsetTop;
-          const height = el.offsetHeight;
-          if (scrollPosition >= top && scrollPosition < top + height) {
-            setActiveSection(section);
-            break;
-          }
+        if (el && scrollPosition >= el.offsetTop) {
+          current = section;
         }
       }
+      setActiveSection(current);
     };
 
-    window.addEventListener('scroll', handleScroll);
-    // Initial check
+    window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const navLinks = [
-    { name: 'Home', href: '#home' },
-    { name: 'About', href: '#about' },
-    { name: 'Skills', href: '#skills' },
-    { name: 'Experience', href: '#experience' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Education', href: '#education' },
-    { name: 'Contact', href: '#contact' },
-  ];
-
-  const handleLinkClick = () => {
-    setIsOpen(false);
-  };
+  const handleLinkClick = () => setIsOpen(false);
 
   return (
-    <nav className={`navbar ${scrolled ? 'navbar-scrolled' : ''}`}>
-      <div className="navbar-container container">
-        <a href="#home" className="navbar-logo">
-          <img src={avatarImg} alt="Anish Kushwaha Avatar" className="navbar-avatar" />
-          <span>Anish Kushwaha</span>
+    <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
+      <nav className="navbar container" aria-label="Primary navigation">
+        <a href="#home" className="brand-link" onClick={handleLinkClick}>
+          <img
+            src="/anish-kushwaha.jpg"
+            alt="Anish Kushwaha"
+            width="34"
+            height="34"
+            decoding="async"
+            className="brand-avatar"
+          />
+          <span className="brand-text">
+            <span className="brand-name">Anish Kushwaha</span>
+            <span className="brand-role">Devzuno</span>
+          </span>
         </a>
 
-        {/* Desktop Menu */}
-        <ul className="nav-menu">
-          {navLinks.map((link) => (
-            <li key={link.name} className="nav-item">
-              <a 
-                href={link.href} 
-                className={`nav-link ${activeSection === link.href.slice(1) ? 'active' : ''}`}
-              >
-                {link.name}
-              </a>
-            </li>
-          ))}
-        </ul>
-
-        {/* Mobile Toggle */}
-        <button className="mobile-toggle" onClick={() => setIsOpen(!isOpen)} aria-label="Toggle menu">
-          {isOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
-
-        {/* Mobile Overlay Backdrop */}
-        <div 
-          className={`mobile-overlay ${isOpen ? 'active' : ''}`} 
-          onClick={() => setIsOpen(false)}
-        />
-
-        {/* Mobile Sidebar */}
-        <div className={`mobile-sidebar ${isOpen ? 'active' : ''}`}>
-          <ul className="mobile-nav-menu">
-            {navLinks.map((link) => (
-              <li key={link.name} className="mobile-nav-item">
-                <a 
-                  href={link.href} 
-                  className={`mobile-nav-link ${activeSection === link.href.slice(1) ? 'active' : ''}`} 
-                  onClick={handleLinkClick}
+        {/* Centered Floating Glass Nav Capsule */}
+        <ul className="nav-capsule">
+          {NAV_LINKS.map((link) => {
+            const isActive = activeSection === link.href.slice(1);
+            return (
+              <li key={link.name}>
+                <a
+                  href={link.href}
+                  className={`nav-pill ${isActive ? 'is-active' : ''}`}
                 >
                   {link.name}
                 </a>
               </li>
-            ))}
-          </ul>
+            );
+          })}
+        </ul>
+
+        {/* Right CTA */}
+        <div className="nav-actions">
+          <a
+            href="#contact"
+            className={`nav-cta ${activeSection === 'contact' ? 'is-active' : ''}`}
+          >
+            <span>Let&apos;s Talk</span>
+            <ArrowUpRight size={15} aria-hidden="true" />
+          </a>
+
+          <button
+            type="button"
+            className="mobile-toggle"
+            onClick={() => setIsOpen((prev) => !prev)}
+            aria-label={isOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={isOpen}
+            aria-controls="mobile-drawer"
+          >
+            {isOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
         </div>
-      </div>
-    </nav>
+      </nav>
+
+      {/* Mobile Overlay & Drawer */}
+      <div
+        className={`mobile-overlay ${isOpen ? 'is-open' : ''}`}
+        onClick={() => setIsOpen(false)}
+        aria-hidden="true"
+      />
+
+      <aside
+        id="mobile-drawer"
+        className={`mobile-drawer ${isOpen ? 'is-open' : ''}`}
+        aria-label="Mobile navigation"
+        aria-hidden={!isOpen}
+      >
+        <div className="drawer-head">
+          <span className="drawer-eyebrow">Navigation</span>
+        </div>
+
+        <ul className="drawer-links">
+          {NAV_LINKS.map((link) => (
+            <li key={link.name}>
+              <a
+                href={link.href}
+                className={`drawer-link ${activeSection === link.href.slice(1) ? 'is-active' : ''}`}
+                onClick={handleLinkClick}
+              >
+                <span className="drawer-index">{link.index}</span>
+                <span>{link.name}</span>
+              </a>
+            </li>
+          ))}
+          <li>
+            <a
+              href="#contact"
+              className={`drawer-link ${activeSection === 'contact' ? 'is-active' : ''}`}
+              onClick={handleLinkClick}
+            >
+              <span className="drawer-index">06</span>
+              <span>Contact</span>
+            </a>
+          </li>
+        </ul>
+
+        <div className="drawer-footer">
+          <a href="mailto:anishkushwaha890@gmail.com" className="drawer-email">
+            <Mail size={15} aria-hidden="true" />
+            <span>anishkushwaha890@gmail.com</span>
+          </a>
+          <div className="drawer-socials">
+            <a href="https://github.com/Anish1990as" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <GithubIcon size={18} />
+            </a>
+            <a href="https://in.linkedin.com/in/anish-kushawaha" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <LinkedinIcon size={18} />
+            </a>
+          </div>
+        </div>
+      </aside>
+    </header>
   );
 }
