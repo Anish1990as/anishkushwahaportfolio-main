@@ -22,7 +22,7 @@ export default function Education() {
                 <GraduationCap size={22} strokeWidth={1.75} />
               </div>
               <div className="edu-badges">
-                <span className="edu-year">2021 — 2025</span>
+                <span className="edu-year">2021 - 2025</span>
                 <span className="chip chip-accent">B.Tech</span>
               </div>
             </div>
@@ -50,7 +50,7 @@ export default function Education() {
                 <Shield size={22} strokeWidth={1.75} />
               </div>
               <div className="edu-badges">
-                <span className="edu-year">May — Jun 2024</span>
+                <span className="edu-year">May - Jun 2024</span>
                 <span className="chip">Virtual Internship</span>
               </div>
             </div>

@@ -1,4 +1,4 @@
-# Anish Kushwaha — Portfolio
+# Anish Kushwaha - Portfolio
 
 Personal portfolio website for **Anish Kushwaha**, Founder & CEO at [Devzuno Technologies Pvt. Ltd.](https://devzuno.com) and Full Stack Developer.
 

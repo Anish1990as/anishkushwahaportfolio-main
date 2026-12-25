@@ -15,70 +15,9 @@ import {
   ClipboardCheck,
   LayoutDashboard,
 } from 'lucide-react';
+import { AppLink } from './Router';
+import { PROJECTS as PROJECTS_DATA } from '../data/siteData';
 import './Projects.css';
-
-const PROJECTS_DATA = [
-  {
-    id: 'school-thinker',
-    index: '01',
-    featured: true,
-    category: 'Flagship SaaS · AI School ERP',
-    title: 'School Thinker',
-    subtitle: 'AI-powered School ERP Platform',
-    role: 'Founder & Lead Architect · Devzuno Technologies',
-    description:
-      'Designed and built an AI-powered School ERP platform to automate admissions, attendance, fees, examinations, transport, and hostel operations across web and mobile.',
-    summary:
-      'Led end-to-end product development, modular system architecture, relational database schema design, REST APIs, and containerized cloud deployment for Devzuno Technologies.',
-    highlights: [
-      'Automated workflows for admissions, attendance, fee management, and exams',
-      'Transport and hostel management modules built inside a unified platform',
-      'Cross-platform web and mobile experience powered by React and React Native',
-      'Dockerized Django backend with PostgreSQL and AWS cloud infrastructure',
-    ],
-    tech: ['Python', 'Django', 'React.js', 'React Native', 'PostgreSQL', 'Docker', 'AWS'],
-  },
-  {
-    id: 'restaurant-booking',
-    index: '02',
-    featured: false,
-    category: 'Full-Stack Web Platform',
-    title: 'Restaurant Booking System',
-    subtitle: 'Reservations, Payments & Admin Panel',
-    role: 'Python Developer Intern',
-    description:
-      'Engineered a full-featured booking platform with user registration, secure table reservations, active payment gateway integration, and a comprehensive admin management panel.',
-    summary:
-      'Built during a remote Python Developer internship to streamline table reservations with RESTful Django APIs, React client workflows, and reliable payment confirmation.',
-    highlights: [
-      'User registration, authentication, and real-time table reservation flow',
-      'Secure payment gateway integration with booking confirmation',
-      'Admin dashboard for managing reservations, availability, and operations',
-      'RESTful backend APIs with SQL database design and unit testing',
-    ],
-    tech: ['Python', 'React.js', 'Django/Flask', 'REST APIs', 'SQL', 'Unit Testing'],
-  },
-  {
-    id: 'lms',
-    index: '03',
-    featured: false,
-    category: 'EdTech Web Application',
-    title: 'Learning Management System (LMS)',
-    subtitle: 'Courses, Quizzes & Progress Tracking',
-    role: 'Summer Trainee · Techpile Technology',
-    description:
-      'Collaborated on developing a robust Learning Management System for student course management, featuring custom quizzes, video lectures, and student progress tracking.',
-    summary:
-      'Designed and shipped collaboratively using Django and modern web fundamentals to give students a structured learning flow with interactive assessments.',
-    highlights: [
-      'Structured course catalog and video lecture delivery experience',
-      'Custom quiz workflows for evaluating student understanding',
-      'Progress tracking dashboard helping students follow course completion',
-      'Responsive frontend built with HTML5, CSS3, JavaScript, and Bootstrap',
-    ],
-    tech: ['Django', 'HTML5', 'CSS3', 'JavaScript', 'Bootstrap', 'Git'],
-  },
-];
 
 function SchoolThinkerPreview() {
   const modules = [
@@ -267,14 +206,21 @@ export default function Projects() {
               ))}
             </div>
 
-            <button
-              type="button"
-              className="project-open-btn"
-              onClick={() => setActiveProject(featured)}
-            >
-              <span>Inspect Case Study</span>
-              <ArrowUpRight size={16} aria-hidden="true" />
-            </button>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '18px', alignItems: 'center', marginTop: 10 }}>
+              <button
+                type="button"
+                className="project-open-btn"
+                style={{ marginTop: 0 }}
+                onClick={() => setActiveProject(featured)}
+              >
+                <span>Quick Preview</span>
+                <ArrowUpRight size={16} aria-hidden="true" />
+              </button>
+              <AppLink to={featured.path} className="project-open-btn" style={{ marginTop: 0 }}>
+                <span>Full Case Study</span>
+                <ArrowUpRight size={16} aria-hidden="true" />
+              </AppLink>
+            </div>
           </div>
 
           <div className="featured-preview">
@@ -285,9 +231,9 @@ export default function Projects() {
         {/* Secondary Side-by-Side Showcase */}
         <div className="projects-secondary-grid">
           {secondary.map((project) => (
-            <article key={project.id} className="project-card studio-card spotlight-card">
+            <article key={project.slug} className="project-card studio-card spotlight-card">
               <div className="card-preview-area">
-                {project.id === 'restaurant-booking' ? <RestaurantPreview /> : <LmsPreview />}
+                {project.slug === 'restaurant-booking' ? <RestaurantPreview /> : <LmsPreview />}
               </div>
 
               <div className="card-body">
@@ -307,14 +253,21 @@ export default function Projects() {
                   ))}
                 </div>
 
-                <button
-                  type="button"
-                  className="project-open-btn"
-                  onClick={() => setActiveProject(project)}
-                >
-                  <span>Inspect Details</span>
-                  <ArrowUpRight size={16} aria-hidden="true" />
-                </button>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px', alignItems: 'center', marginTop: 10 }}>
+                  <button
+                    type="button"
+                    className="project-open-btn"
+                    style={{ marginTop: 0 }}
+                    onClick={() => setActiveProject(project)}
+                  >
+                    <span>Quick Preview</span>
+                    <ArrowUpRight size={15} aria-hidden="true" />
+                  </button>
+                  <AppLink to={project.path} className="project-open-btn" style={{ marginTop: 0 }}>
+                    <span>Full Case Study</span>
+                    <ArrowUpRight size={15} aria-hidden="true" />
+                  </AppLink>
+                </div>
               </div>
             </article>
           ))}
@@ -386,14 +339,22 @@ export default function Projects() {
                 >
                   Close
                 </button>
-                <a
-                  href="#contact"
+                <AppLink
+                  to={activeProject.path}
+                  className="btn btn-secondary"
+                  onClick={() => setActiveProject(null)}
+                >
+                  <span>Full Case Study</span>
+                  <ArrowUpRight size={15} aria-hidden="true" />
+                </AppLink>
+                <AppLink
+                  to="/#contact"
                   className="btn btn-primary"
                   onClick={() => setActiveProject(null)}
                 >
-                  <span>Discuss a Similar Project</span>
+                  <span>Discuss Similar</span>
                   <ArrowUpRight size={16} aria-hidden="true" />
-                </a>
+                </AppLink>
               </div>
             </div>
           </div>,

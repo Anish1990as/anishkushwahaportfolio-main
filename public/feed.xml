@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Anish Kushwaha - Engineering &amp; Growth Journal</title>
+    <link>https://anishkushwaha.in/blog/</link>
+    <description>Practical guides on AI School ERP architecture, React &amp; Vite technical SEO, local SEO, and mobile app development.</description>
+    <language>en-in</language>
+    <atom:link href="https://anishkushwaha.in/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How to Architect a Modular AI School ERP with Django, React &amp; Docker</title>
+      <link>https://anishkushwaha.in/blog/ai-school-erp-architecture-django-react/</link>
+      <guid isPermaLink="true">https://anishkushwaha.in/blog/ai-school-erp-architecture-django-react/</guid>
+      <pubDate>Sat, 19 Dec 2026 18:30:00 GMT</pubDate>
+      <category>Architecture</category>
+      <description>A real-world look at structuring a multi-module School ERP backend, relational PostgreSQL schemas, shared REST APIs for web and React Native, and repeatable Docker deployments.</description>
+    </item>
+    <item>
+      <title>React + Vite Technical SEO Checklist for Real Google Rankings</title>
+      <link>https://anishkushwaha.in/blog/react-vite-spa-technical-seo-checklist/</link>
+      <guid isPermaLink="true">https://anishkushwaha.in/blog/react-vite-spa-technical-seo-checklist/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:30:00 GMT</pubDate>
+      <category>Technical SEO</category>
+      <description>Why default React + Vite builds struggle to rank, and the exact checklist - per-route pre-rendered HTML, unique meta tags, Schema.org JSON-LD, Core Web Vitals, and clean sitemaps - that fixes it.</description>
+    </item>
+    <item>
+      <title>How Businesses in Sonbhadra &amp; Small Cities Can Rank Higher on Google</title>
+      <link>https://anishkushwaha.in/blog/local-seo-guide-for-small-town-businesses/</link>
+      <guid isPermaLink="true">https://anishkushwaha.in/blog/local-seo-guide-for-small-town-businesses/</guid>
+      <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
+      <category>Local SEO</category>
+      <description>Practical local ranking steps - without spammy doorway pages - for schools, clinics, restaurants, and service businesses competing in Robertsganj, Sonbhadra, and nearby UP cities.</description>
+    </item>
+    <item>
+      <title>A Practical Guide to Automating School Admissions, Attendance &amp; Fee Billing</title>
+      <link>https://anishkushwaha.in/blog/automating-school-admissions-attendance-fees/</link>
+      <guid isPermaLink="true">https://anishkushwaha.in/blog/automating-school-admissions-attendance-fees/</guid>
+      <pubDate>Wed, 23 Dec 2026 18:30:00 GMT</pubDate>
+      <category>School ERP</category>
+      <description>Moving off paper registers doesn’t have to overwhelm staff. Here is the clean phased rollout order schools can use to digitize admissions, attendance, fees, exams, and transport.</description>
+    </item>
+    <item>
+      <title>React Native vs Flutter for Business &amp; School Mobile Apps</title>
+      <link>https://anishkushwaha.in/blog/react-native-vs-flutter-business-mobile-apps/</link>
+      <guid isPermaLink="true">https://anishkushwaha.in/blog/react-native-vs-flutter-business-mobile-apps/</guid>
+      <pubDate>Thu, 24 Dec 2026 18:30:00 GMT</pubDate>
+      <category>Mobile Engineering</category>
+      <description>Both frameworks ship great Android and iOS apps - the smarter choice comes down to your web stack, team familiarity, ecosystem needs, and long-term maintenance cost.</description>
+    </item>
+  </channel>
+</rss>

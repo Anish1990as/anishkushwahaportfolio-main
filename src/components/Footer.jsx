@@ -1,16 +1,8 @@
 import { Mail, ArrowUp } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
+import { AppLink } from './Router';
+import { SITE, SERVICES } from '../data/siteData';
 import './Footer.css';
-
-const FOOTER_LINKS = [
-  { name: 'About', href: '#about' },
-  { name: 'Services', href: '#services' },
-  { name: 'Skills', href: '#skills' },
-  { name: 'Projects', href: '#projects' },
-  { name: 'Experience', href: '#experience' },
-  { name: 'FAQ', href: '#faq' },
-  { name: 'Contact', href: '#contact' },
-];
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -25,21 +17,27 @@ export default function Footer() {
       <div className="container footer-inner">
         <div className="footer-top">
           <div className="footer-brand">
-            <span className="footer-name">Anish Kushwaha</span>
+            <span className="footer-name">{SITE.name}</span>
             <span className="footer-sub">Founder @ Devzuno Technologies · Full Stack Developer</span>
           </div>
 
-          <ul className="footer-nav">
-            {FOOTER_LINKS.map((link) => (
-              <li key={link.name}>
-                <a href={link.href}>{link.name}</a>
+          <ul className="footer-nav" aria-label="Services">
+            {SERVICES.map((s) => (
+              <li key={s.slug}>
+                <AppLink to={s.path}>{s.shortTitle}</AppLink>
               </li>
             ))}
+            <li>
+              <AppLink to="/blog/">Blog</AppLink>
+            </li>
+            <li>
+              <AppLink to="/#contact">Contact</AppLink>
+            </li>
           </ul>
 
           <div className="footer-socials" aria-label="Social links">
             <a
-              href="https://github.com/Anish1990as"
+              href={SITE.socials.github}
               target="_blank"
               rel="noopener noreferrer"
               className="footer-social-btn"
@@ -48,7 +46,7 @@ export default function Footer() {
               <GithubIcon size={17} />
             </a>
             <a
-              href="https://in.linkedin.com/in/anish-kushawaha"
+              href={SITE.socials.linkedin}
               target="_blank"
               rel="noopener noreferrer"
               className="footer-social-btn"
@@ -57,7 +55,7 @@ export default function Footer() {
               <LinkedinIcon size={17} />
             </a>
             <a
-              href="mailto:anishkushwaha890@gmail.com"
+              href={`mailto:${SITE.email}`}
               className="footer-social-btn"
               aria-label="Email"
             >
@@ -68,16 +66,16 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <p className="footer-copy">
-            &copy; {currentYear} Anish Kushwaha. All rights reserved.{' '}
+            &copy; {currentYear} {SITE.name}. All rights reserved.{' '}
             <span className="footer-credit">
               Designed by{' '}
-              <a href="https://devzuno.com" target="_blank" rel="noopener noreferrer">
-                Devzuno Technologies Pvt. Ltd.
+              <a href={SITE.companyUrl} target="_blank" rel="noopener noreferrer">
+                {SITE.brand}
               </a>
             </span>
           </p>
 
-          <a href="#home" onClick={scrollToTop} className="back-to-top" aria-label="Back to top">
+          <a href="#top" onClick={scrollToTop} className="back-to-top" aria-label="Back to top">
             <span>Back to top</span>
             <ArrowUp size={15} aria-hidden="true" />
           </a>

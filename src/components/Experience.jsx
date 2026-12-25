@@ -9,7 +9,7 @@ const EXPERIENCE_DATA = [
     company: 'Devzuno Technologies Pvt. Ltd.',
     companyUrl: 'https://devzuno.com',
     location: 'India (On-site)',
-    period: 'Jan 2026 — Present',
+    period: 'Jan 2026 - Present',
     type: 'Full-time',
     details:
       'Building School Thinker, an AI-powered School ERP platform to automate admissions, attendance, fees, examinations, transport, and hostel operations. Leading product development, technical architecture, and cloud deployment using Python, Django, React, React Native, Node.js, and Docker.',
@@ -21,7 +21,7 @@ const EXPERIENCE_DATA = [
     role: 'Python Developer',
     company: '',
     location: 'Kerala, India (Remote)',
-    period: 'Aug 2025 — Nov 2025',
+    period: 'Aug 2025 - Nov 2025',
     type: 'Internship',
     details:
       'Developed scalable web applications using Python and React. Designed and implemented a comprehensive Restaurant Booking System with secure payment gateway integration, user registration, and an admin dashboard. Built RESTful APIs using Django.',
@@ -33,7 +33,7 @@ const EXPERIENCE_DATA = [
     role: 'Summer Trainee',
     company: 'Techpile Technology Pvt. Ltd.',
     location: 'Lucknow, Uttar Pradesh, India',
-    period: 'Jul 2024 — Aug 2025',
+    period: 'Jul 2024 - Aug 2025',
     type: 'Apprenticeship',
     details:
       'Gained hands-on experience in web development using HTML, CSS, and Django. Collaborated with team members to design and build a Learning Management System (LMS) project.',

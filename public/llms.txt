@@ -1,0 +1,32 @@
+# Anish Kushwaha - Founder @ Devzuno Technologies
+
+> Anish Kushwaha is the Founder & CEO at Devzuno Technologies Pvt. Ltd. (https://devzuno.com), based in Robertsganj, Sonbhadra, Uttar Pradesh, India. He builds AI School ERP software (School Thinker), custom websites, React Native mobile apps, technical & local SEO systems, and digital growth solutions.
+
+## Contact
+- Website: https://anishkushwaha.in/
+- Company: https://devzuno.com
+- Email: anishkushwaha890@gmail.com
+- Phone: +91 9219317352
+- GitHub: https://github.com/Anish1990as
+- LinkedIn: https://in.linkedin.com/in/anish-kushawaha
+- Location: Robertsganj, Sonbhadra, Uttar Pradesh, India
+- Service Areas: Pan-India (All States), Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Kolkata, Lucknow, Varanasi, Uttar Pradesh, Sonbhadra
+
+## Services
+- [Website Development Services](https://anishkushwaha.in/services/website-development/): Custom React & Django website development across India. Fast, mobile-first business websites, e-commerce stores, and SaaS platforms built to convert.
+- [Mobile App Development Services](https://anishkushwaha.in/services/mobile-app-development/): Cross-platform React Native Android and iOS mobile app development across India. Scalable Django/Node APIs, admin dashboards, and store-ready builds.
+- [Technical & Local SEO Services](https://anishkushwaha.in/services/seo-services/): Technical SEO, on-page optimization, Schema.org structured data, Core Web Vitals, pre-rendering & local SEO services for businesses across India.
+- [Digital Marketing & Growth Services](https://anishkushwaha.in/services/digital-marketing/): Result-focused digital marketing, lead generation, social media visibility & conversion landing pages for startups and businesses across India.
+- [AI School ERP Software - School Thinker](https://anishkushwaha.in/services/ai-school-erp/): School Thinker by Devzuno Technologies - AI-powered School ERP automating admissions, attendance, fees, exams, transport & hostel operations on web and mobile.
+
+## Case Studies
+- [School Thinker](https://anishkushwaha.in/projects/school-thinker/): Case study of School Thinker, an AI-powered School ERP built with Python, Django, React, React Native, PostgreSQL, Docker & AWS by Anish Kushwaha.
+- [Restaurant Booking System](https://anishkushwaha.in/projects/restaurant-booking/): Full-stack Restaurant Booking System with table reservations, payment gateway integration, Django REST APIs, React UI, and admin panel.
+- [Learning Management System (LMS)](https://anishkushwaha.in/projects/lms-platform/): Django-based Learning Management System featuring course catalogs, custom quizzes, video lectures, and student progress tracking.
+
+## Guides & Blog
+- [How to Architect a Modular AI School ERP with Django, React & Docker](https://anishkushwaha.in/blog/ai-school-erp-architecture-django-react/): A real-world look at structuring a multi-module School ERP backend, relational PostgreSQL schemas, shared REST APIs for web and React Native, and repeatable Docker deployments.
+- [React + Vite Technical SEO Checklist for Real Google Rankings](https://anishkushwaha.in/blog/react-vite-spa-technical-seo-checklist/): Why default React + Vite builds struggle to rank, and the exact checklist - per-route pre-rendered HTML, unique meta tags, Schema.org JSON-LD, Core Web Vitals, and clean sitemaps - that fixes it.
+- [How Businesses in Sonbhadra & Small Cities Can Rank Higher on Google](https://anishkushwaha.in/blog/local-seo-guide-for-small-town-businesses/): Practical local ranking steps - without spammy doorway pages - for schools, clinics, restaurants, and service businesses competing in Robertsganj, Sonbhadra, and nearby UP cities.
+- [A Practical Guide to Automating School Admissions, Attendance & Fee Billing](https://anishkushwaha.in/blog/automating-school-admissions-attendance-fees/): Moving off paper registers doesn’t have to overwhelm staff. Here is the clean phased rollout order schools can use to digitize admissions, attendance, fees, exams, and transport.
+- [React Native vs Flutter for Business & School Mobile Apps](https://anishkushwaha.in/blog/react-native-vs-flutter-business-mobile-apps/): Both frameworks ship great Android and iOS apps - the smarter choice comes down to your web stack, team familiarity, ecosystem needs, and long-term maintenance cost.

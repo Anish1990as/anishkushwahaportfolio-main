@@ -1,5 +1,5 @@
 :root {
-  /* Palette — Golden White & Brushed Gold Editorial */
+  /* Palette - Golden White & Brushed Gold Editorial */
   --bg-canvas: #faf6ee;
   --bg-elevated: #ffffff;
   --bg-surface: #f4ede0;
@@ -7,7 +7,7 @@
   --bg-glass: rgba(250, 246, 238, 0.84);
   --bg-glass-strong: rgba(250, 246, 238, 0.94);
 
-  /* Ink — Rich Espresso Charcoal (WCAG AA+) */
+  /* Ink - Rich Espresso Charcoal (WCAG AA+) */
   --text-primary: #1c1710;
   --text-secondary: #574d3e;
   --text-muted: #766a58;
@@ -303,7 +303,7 @@ img {
   z-index: 1;
 }
 
-/* Buttons — Titanium Primary & Glass Secondary */
+/* Buttons - Titanium Primary & Glass Secondary */
 .btn {
   display: inline-flex;
   align-items: center;

@@ -14,7 +14,7 @@ import './Contact.css';
 
 const WEB3FORMS_ACCESS_KEY = 'aff7e240-0bac-4237-8634-f1209c8e3434';
 const CONTACT_EMAIL = 'anishkushwaha890@gmail.com';
-const CONTACT_PHONE = '+91 9653045949';
+const CONTACT_PHONE = '+91 9219317352';
 
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' });
@@ -89,11 +89,11 @@ export default function Contact() {
           {/* Left Info Panel */}
           <div className="contact-info">
             <div className="section-header contact-header">
-              <span className="section-eyebrow">08 / Contact</span>
+              <span className="section-eyebrow">09 / Contact</span>
               <h2 id="contact-heading">Have a product in mind? Let&apos;s build it.</h2>
               <p>
                 Reach out for website development, mobile apps, SEO, digital marketing, or AI School
-                ERP solutions in Sonbhadra, Uttar Pradesh, and across India.
+                ERP solutions anywhere in India.
               </p>
             </div>
 
@@ -131,7 +131,7 @@ export default function Contact() {
                 </div>
                 <div className="contact-tile-copy">
                   <span className="contact-label">Phone</span>
-                  <a href="tel:+919653045949" className="contact-value">
+                  <a href="tel:+919219317352" className="contact-value">
                     {CONTACT_PHONE}
                   </a>
                 </div>

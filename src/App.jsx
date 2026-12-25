@@ -1,4 +1,7 @@
 import { useEffect, useState } from 'react';
+import { ArrowRight } from 'lucide-react';
+import { AppLink } from './components/Router';
+import { useRoute } from './components/routeContext';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -7,15 +10,46 @@ import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
 import Education from './components/Education';
+import BlogPreview from './components/BlogPreview';
 import FAQ from './components/FAQ';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import ServicePage from './pages/ServicePage';
+import ProjectPage from './pages/ProjectPage';
+import BlogIndexPage from './pages/BlogIndexPage';
+import BlogPostPage from './pages/BlogPostPage';
+
+function NotFoundView() {
+  return (
+    <div className="page-shell">
+      <div className="container">
+        <div className="page-hero">
+          <span className="section-eyebrow">404 · Not Found</span>
+          <h1 className="page-title">This page doesn&apos;t exist.</h1>
+          <p className="page-lead">
+            The link may have moved or been mistyped. Explore Anish Kushwaha&apos;s portfolio,
+            services, case studies, or blog below.
+          </p>
+          <div className="page-hero-actions">
+            <AppLink to="/" className="btn btn-primary">
+              <span>Back to Home</span>
+              <ArrowRight size={16} aria-hidden="true" />
+            </AppLink>
+            <AppLink to="/blog/" className="btn btn-secondary">
+              Browse Blog
+            </AppLink>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 function App() {
+  const { route } = useRoute();
   const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
-    // Track scroll progress bar
     let ticking = false;
     const updateProgress = () => {
       const scrollTop = window.scrollY;
@@ -35,7 +69,6 @@ function App() {
     window.addEventListener('scroll', handleScroll, { passive: true });
     updateProgress();
 
-    // Pointer-follow subtle spotlight on studio cards
     const handlePointerMove = (e) => {
       const card = e.target.closest?.('.spotlight-card');
       if (!card) return;
@@ -45,32 +78,67 @@ function App() {
     };
     document.addEventListener('pointermove', handlePointerMove, { passive: true });
 
-    // Scroll reveal observer
-    const revealElements = document.querySelectorAll('.reveal');
-    let observer;
-    if (!('IntersectionObserver' in window)) {
-      revealElements.forEach((el) => el.classList.add('reveal-visible'));
-    } else {
-      observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('reveal-visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        },
-        { root: null, rootMargin: '0px 0px -40px 0px', threshold: 0.08 }
-      );
-      revealElements.forEach((el) => observer.observe(el));
-    }
-
     return () => {
       window.removeEventListener('scroll', handleScroll);
       document.removeEventListener('pointermove', handlePointerMove);
-      if (observer) observer.disconnect();
     };
   }, []);
+
+  // Re-run reveal observer whenever route switches back to home
+  useEffect(() => {
+    const revealElements = document.querySelectorAll('.reveal');
+    if (!revealElements.length) return;
+
+    if (!('IntersectionObserver' in window)) {
+      revealElements.forEach((el) => el.classList.add('reveal-visible'));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { root: null, rootMargin: '0px 0px -40px 0px', threshold: 0.08 }
+    );
+    revealElements.forEach((el) => observer.observe(el));
+
+    return () => observer.disconnect();
+  }, [route.path]);
+
+  const renderMain = () => {
+    switch (route.type) {
+      case 'service':
+        return <ServicePage service={route.data} />;
+      case 'project':
+        return <ProjectPage project={route.data} />;
+      case 'blog-index':
+        return <BlogIndexPage />;
+      case 'blog-post':
+        return <BlogPostPage post={route.data} />;
+      case 'not-found':
+        return <NotFoundView />;
+      default:
+        return (
+          <>
+            <Hero />
+            <About />
+            <Services />
+            <Skills />
+            <Projects />
+            <Experience />
+            <Education />
+            <BlogPreview />
+            <FAQ />
+            <Contact />
+          </>
+        );
+    }
+  };
 
   return (
     <>
@@ -87,17 +155,7 @@ function App() {
       </div>
 
       <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Services />
-        <Skills />
-        <Projects />
-        <Experience />
-        <Education />
-        <FAQ />
-        <Contact />
-      </main>
+      <main>{renderMain()}</main>
       <Footer />
     </>
   );

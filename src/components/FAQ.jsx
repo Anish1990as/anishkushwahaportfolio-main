@@ -1,42 +1,11 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import { AppLink } from './Router';
+import { HOME_FAQS } from '../data/siteData';
 import './FAQ.css';
 
-const FAQ_ITEMS = [
-  {
-    id: 'faq-1',
-    question: 'Do you provide website development in Robertsganj and Sonbhadra?',
-    answer:
-      'Yes. Through Devzuno Technologies, I build custom business websites, e-commerce stores, and scalable web applications for businesses, institutes, and startups in Robertsganj, Sonbhadra, Obra, Renukoot, Mirzapur, Varanasi, Singrauli, and across India.',
-  },
-  {
-    id: 'faq-2',
-    question: 'Can you build Android and iOS mobile apps for businesses or schools?',
-    answer:
-      'Yes. I architect cross-platform Android and iOS mobile applications using React Native paired with secure Django, Django REST Framework, or Node.js backends and admin dashboards.',
-  },
-  {
-    id: 'faq-3',
-    question: 'Do you offer SEO services to rank on Google locally?',
-    answer:
-      'Yes. Services include technical SEO, on-page optimization, Schema.org structured data, Core Web Vitals speed improvements, sitemap and Search Console setup, and local SEO targeting Sonbhadra and Uttar Pradesh search queries.',
-  },
-  {
-    id: 'faq-4',
-    question: 'Do you handle digital marketing along with websites and apps?',
-    answer:
-      'Yes. Beyond development, Devzuno Technologies helps businesses grow online with digital marketing strategy, social media visibility, search positioning, and conversion-focused landing pages.',
-  },
-  {
-    id: 'faq-5',
-    question: 'How can I start a website, app, SEO, or School ERP project?',
-    answer:
-      'Use the contact form below, email anishkushwaha890@gmail.com, or call +91 9653045949 with your requirements. I typically respond within 24 hours with next steps.',
-  },
-];
-
 export default function FAQ() {
-  const [openId, setOpenId] = useState(FAQ_ITEMS[0].id);
+  const [openId, setOpenId] = useState(HOME_FAQS[0].id);
 
   const toggleItem = (id) => {
     setOpenId((prev) => (prev === id ? null : id));
@@ -51,16 +20,19 @@ export default function FAQ() {
       <div className="container">
         <div className="faq-layout">
           <div className="section-header faq-header">
-            <span className="section-eyebrow">07 / FAQ</span>
+            <span className="section-eyebrow">08 / FAQ</span>
             <h2 id="faq-heading">Common questions.</h2>
             <p>
-              Quick answers about website development, mobile apps, local SEO, digital marketing,
-              and School ERP services in Sonbhadra &amp; Uttar Pradesh.
+              Quick answers about website development, mobile apps, SEO, digital marketing, and
+              School ERP services across India.
             </p>
+            <AppLink to="/blog/" className="related-cta" style={{ marginTop: 14 }}>
+              Browse all technical guides →
+            </AppLink>
           </div>
 
           <div className="faq-list">
-            {FAQ_ITEMS.map((item) => {
+            {HOME_FAQS.map((item) => {
               const isOpen = openId === item.id;
               return (
                 <article

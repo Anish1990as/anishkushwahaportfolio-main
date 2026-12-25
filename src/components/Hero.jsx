@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section id="home" className="hero-section">
       <div className="hero-container container">
-        {/* Left — Editorial Founder Pitch */}
+        {/* Left - Editorial Founder Pitch */}
         <div className="hero-content">
           <div className="hero-status-pill">
             <span className="status-dot" aria-hidden="true" />
@@ -35,9 +35,9 @@ export default function Hero() {
           </p>
 
           <p className="hero-description">
-            Based in Robertsganj, Sonbhadra (Uttar Pradesh). I lead website development, mobile app
-            development, technical SEO, digital marketing, and AI School ERP solutions using Python,
-            Django, React, React Native, and Docker.
+            Leading website development, mobile app development, technical SEO, digital marketing,
+            and AI School ERP solutions for schools, startups, and businesses across India - built
+            with Python, Django, React, React Native, and Docker.
           </p>
 
           <div className="hero-actions">
@@ -98,7 +98,7 @@ export default function Hero() {
           </dl>
         </div>
 
-        {/* Right — Editorial Studio Portrait Frame */}
+        {/* Right - Editorial Studio Portrait Frame */}
         <div className="hero-visual">
           <div className="portrait-stage">
             <div className="portrait-ambient" aria-hidden="true" />
